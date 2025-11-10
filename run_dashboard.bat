@@ -1,0 +1,9 @@
+@echo off
+echo 🗳️ Starting Coimbatore Election Dashboard...
+echo.
+echo Installing dependencies...
+pip install -r requirements.txt
+echo.
+echo Starting Streamlit dashboard...
+streamlit run app/streamlit_app.py
+pause
